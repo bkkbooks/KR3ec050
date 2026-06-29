@@ -1,0 +1,2964 @@
+canonical_identifier: bkk:krp/KR3ec050/v1
+canonical_location: https://kanripo.org/bkk/KR3ec050/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 本草崇原
+  identifiers:
+    krp: KR3ec050
+  tags:
+    kr-categories: KR3ec
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ec050.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3ec050_000.yaml, hash: 'sha256:d2e57606b6ac26c5ad25121844fdb85f3b04d7cf8f9aaacd8b18d50395278fb8'}
+  - {seq: 1, filename: KR3ec050_001.yaml, hash: 'sha256:467e40fe791335ceb31127e899a47a965486359426197531162e6dbb74c86364'}
+  - {seq: 2, filename: KR3ec050_002.yaml, hash: 'sha256:64498220a0aa68302db5c0d6478fc0614e7f60e3bcd9dc5e2ad4b12e100fcb8e'}
+  - {seq: 3, filename: KR3ec050_003.yaml, hash: 'sha256:c48e303191c05fca7e641c81ed698f71cc0070e623576d1fce7f7eaa4b59aaa0'}
+  - {seq: 0, filename: KR3ec050_000.yaml, hash: 'sha256:d2e57606b6ac26c5ad25121844fdb85f3b04d7cf8f9aaacd8b18d50395278fb8'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ec050_000.markers.yaml, hash: 'sha256:97403f4c1dcdb1edb118d61a6b959d7f0420514dee805c39a98238c85dfa7dd0'}
+  - {seq: 1, role: markers, filename: assets/KR3ec050_001.markers.yaml, hash: 'sha256:830c4f206b85382f8ad9bdd956eb7f661cab117a7e5304c366adb4dfafa04105'}
+  - {seq: 2, role: markers, filename: assets/KR3ec050_002.markers.yaml, hash: 'sha256:175559aea315918f1e4519f7baabc141c9440160d303b2fba32b543ea9e2a7e0'}
+  - {seq: 3, role: markers, filename: assets/KR3ec050_003.markers.yaml, hash: 'sha256:3185050a498ca8f171e7d9dc9f30666a4764b7728e9108270762285af0cd06f7'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ec050_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 482
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3.h1s1
+    span:
+    - body
+    - 0
+    - 32070
+  label: 卷上本經上品
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d2
+    span:
+    - body
+    - 6
+    - 305
+  label: 人參
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d3
+    span:
+    - body
+    - 305
+    - 621
+  label: 甘草
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d4
+    span:
+    - body
+    - 621
+    - 967
+  label: 黃耆
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d5
+    span:
+    - body
+    - 967
+    - 1723
+  label: 白朮
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d6
+    span:
+    - body
+    - 1723
+    - 1946
+  label: 蒼朮附
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d7
+    span:
+    - body
+    - 1946
+    - 2268
+  label: 薯蕷
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d8
+    span:
+    - body
+    - 2268
+    - 2770
+  label: 石斛
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d9
+    span:
+    - body
+    - 2770
+    - 3113
+  label: 酸棗仁
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d10
+    span:
+    - body
+    - 3113
+    - 3505
+  label: 大棗
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d11
+    span:
+    - body
+    - 3505
+    - 3828
+  label: 芡實
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d12
+    span:
+    - body
+    - 3828
+    - 4085
+  label: 蓮實
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d13
+    span:
+    - body
+    - 4085
+    - 4108
+  label: 蓮花附
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d14
+    span:
+    - body
+    - 4108
+    - 4145
+  label: 蓮蕊須附
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d15
+    span:
+    - body
+    - 4145
+    - 4193
+  label: 蓮房附
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d16
+    span:
+    - body
+    - 4193
+    - 4237
+  label: 蓮薏附
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d17
+    span:
+    - body
+    - 4237
+    - 4300
+  label: 荷葉附
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d18
+    span:
+    - body
+    - 4300
+    - 4340
+  label: 荷鼻附
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d19
+    span:
+    - body
+    - 4340
+    - 4542
+  label: 薏苡仁
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d20
+    span:
+    - body
+    - 4542
+    - 4761
+  label: 大麻仁
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d21
+    span:
+    - body
+    - 4761
+    - 5064
+  label: 巨勝子
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d22
+    span:
+    - body
+    - 5064
+    - 5391
+  label: 赤箭
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d23
+    span:
+    - body
+    - 5391
+    - 5802
+  label: 乾地黃
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d24
+    span:
+    - body
+    - 5802
+    - 6194
+  label: 麥門冬
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d25
+    span:
+    - body
+    - 6194
+    - 6614
+  label: 天門冬
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d26
+    span:
+    - body
+    - 6614
+    - 7078
+  label: 葳蕤
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d27
+    span:
+    - body
+    - 7078
+    - 7363
+  label: 牛膝
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d28
+    span:
+    - body
+    - 7363
+    - 7676
+  label: 杜仲
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d29
+    span:
+    - body
+    - 7676
+    - 8002
+  label: 枸杞
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d30
+    span:
+    - body
+    - 8002
+    - 8041
+  label: 枸杞苗附
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d31
+    span:
+    - body
+    - 8041
+    - 8055
+  label: 地骨皮附
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d32
+    span:
+    - body
+    - 8055
+    - 8082
+  label: 枸杞子附
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d33
+    span:
+    - body
+    - 8082
+    - 8328
+  label: 女貞實
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d34
+    span:
+    - body
+    - 8328
+    - 8929
+  label: 五加皮
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d35
+    span:
+    - body
+    - 8929
+    - 9322
+  label: 肉蓯蓉
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d36
+    span:
+    - body
+    - 9322
+    - 9541
+  label: 巴戟天
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d37
+    span:
+    - body
+    - 9541
+    - 9850
+  label: 五味子
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d38
+    span:
+    - body
+    - 9850
+    - 10197
+  label: 蛇床子
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d39
+    span:
+    - body
+    - 10197
+    - 10537
+  label: 覆盆子
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d40
+    span:
+    - body
+    - 10537
+    - 10805
+  label: 菟絲子
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d41
+    span:
+    - body
+    - 10805
+    - 11112
+  label: 沙參
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d42
+    span:
+    - body
+    - 11112
+    - 11380
+  label: 澤瀉
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d43
+    span:
+    - body
+    - 11380
+    - 11900
+  label: 菖蒲
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d44
+    span:
+    - body
+    - 11900
+    - 12164
+  label: 遠志
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d45
+    span:
+    - body
+    - 12164
+    - 12594
+  label: 細辛
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d46
+    span:
+    - body
+    - 12594
+    - 13037
+  label: 柴胡
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d47
+    span:
+    - body
+    - 13037
+    - 13436
+  label: 升麻
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d48
+    span:
+    - body
+    - 13436
+    - 13984
+  label: 桂
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d49
+    span:
+    - body
+    - 13984
+    - 14344
+  label: 羌活
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d50
+    span:
+    - body
+    - 14344
+    - 14667
+  label: 防風
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d51
+    span:
+    - body
+    - 14667
+    - 14996
+  label: 紫蘇
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d52
+    span:
+    - body
+    - 14996
+    - 15015
+  label: 蘇子附
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d53
+    span:
+    - body
+    - 15015
+    - 15066
+  label: 蘇枝附
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d54
+    span:
+    - body
+    - 15066
+    - 15668
+  label: 橘皮
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d55
+    span:
+    - body
+    - 15668
+    - 15696
+  label: 青橘皮附
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d56
+    span:
+    - body
+    - 15696
+    - 15722
+  label: 橘核附
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d57
+    span:
+    - body
+    - 15722
+    - 15762
+  label: 橘葉附
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d58
+    span:
+    - body
+    - 15762
+    - 16007
+  label: 辛夷
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d59
+    span:
+    - body
+    - 16007
+    - 16279
+  label: 木香
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d60
+    span:
+    - body
+    - 16279
+    - 16525
+  label: 續斷
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d61
+    span:
+    - body
+    - 16525
+    - 16893
+  label: 蒺藜
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d62
+    span:
+    - body
+    - 16893
+    - 17121
+  label: 桑根白皮
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d63
+    span:
+    - body
+    - 17121
+    - 17286
+  label: 桑葉
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d64
+    span:
+    - body
+    - 17286
+    - 17341
+  label: 桑枝附
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d65
+    span:
+    - body
+    - 17341
+    - 17373
+  label: 桑椹附
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d66
+    span:
+    - body
+    - 17373
+    - 17428
+  label: 桑花附
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d67
+    span:
+    - body
+    - 17428
+    - 17808
+  label: 桑上寄生
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d68
+    span:
+    - body
+    - 17808
+    - 17824
+  label: 寄生實
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d69
+    span:
+    - body
+    - 17824
+    - 18095
+  label: 柏子仁
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d70
+    span:
+    - body
+    - 18095
+    - 18306
+  label: 側柏葉附
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d71
+    span:
+    - body
+    - 18306
+    - 18569
+  label: 松脂
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d72
+    span:
+    - body
+    - 18569
+    - 18601
+  label: 松節附
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d73
+    span:
+    - body
+    - 18601
+    - 18633
+  label: 松花附
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d74
+    span:
+    - body
+    - 18633
+    - 18915
+  label: 茯苓
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d75
+    span:
+    - body
+    - 18915
+    - 18944
+  label: 赤茯苓附
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d76
+    span:
+    - body
+    - 18944
+    - 19023
+  label: 茯神附
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d77
+    span:
+    - body
+    - 19023
+    - 19044
+  label: 茯苓皮附
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d78
+    span:
+    - body
+    - 19044
+    - 19130
+  label: 神木附
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d79
+    span:
+    - body
+    - 19130
+    - 19407
+  label: 蔓荊子
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d80
+    span:
+    - body
+    - 19407
+    - 19435
+  label: 小荊實附
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d81
+    span:
+    - body
+    - 19435
+    - 19809
+  label: 槐實
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d82
+    span:
+    - body
+    - 19809
+    - 19847
+  label: 槐花附
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d83
+    span:
+    - body
+    - 19847
+    - 19889
+  label: 槐枝附
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d84
+    span:
+    - body
+    - 19889
+    - 19923
+  label: 槐葉附
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d85
+    span:
+    - body
+    - 19923
+    - 19958
+  label: 槐膠附
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d86
+    span:
+    - body
+    - 19958
+    - 20411
+  label: 乾漆
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d87
+    span:
+    - body
+    - 20411
+    - 20985
+  label: 黃連
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d88
+    span:
+    - body
+    - 20985
+    - 21219
+  label: 蒲黃
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d89
+    span:
+    - body
+    - 21219
+    - 21530
+  label: 菊花
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d90
+    span:
+    - body
+    - 21530
+    - 21767
+  label: 茵陳蒿
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d91
+    span:
+    - body
+    - 21767
+    - 22100
+  label: 天名精
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d92
+    span:
+    - body
+    - 22100
+    - 22137
+  label: 鶴蝨附
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d93
+    span:
+    - body
+    - 22137
+    - 22213
+  label: 土牛膝附
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d94
+    span:
+    - body
+    - 22213
+    - 22498
+  label: 石龍芻
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d95
+    span:
+    - body
+    - 22498
+    - 22764
+  label: 車前子
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d96
+    span:
+    - body
+    - 22764
+    - 23002
+  label: 冬葵子
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d97
+    span:
+    - body
+    - 23002
+    - 23190
+  label: 地膚子
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d98
+    span:
+    - body
+    - 23190
+    - 23384
+  label: 決明子
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d99
+    span:
+    - body
+    - 23384
+    - 23543
+  label: 茺蔚子
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d100
+    span:
+    - body
+    - 23543
+    - 23765
+  label: 茺蔚莖葉花穗
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d101
+    span:
+    - body
+    - 23765
+    - 24111
+  label: 丹砂
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d102
+    span:
+    - body
+    - 24111
+    - 24282
+  label: 雲母
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d103
+    span:
+    - body
+    - 24282
+    - 24665
+  label: 赤石脂
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d104
+    span:
+    - body
+    - 24665
+    - 24897
+  label: 滑石
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d105
+    span:
+    - body
+    - 24897
+    - 25253
+  label: 硝石
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d106
+    span:
+    - body
+    - 25253
+    - 25716
+  label: 朴硝
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d107
+    span:
+    - body
+    - 25716
+    - 26047
+  label: 礬石
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d108
+    span:
+    - body
+    - 26047
+    - 26358
+  label: 石膽
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d109
+    span:
+    - body
+    - 26358
+    - 26569
+  label: 石鐘乳
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d110
+    span:
+    - body
+    - 26569
+    - 26700
+  label: 禹餘糧
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d111
+    span:
+    - body
+    - 26700
+    - 26858
+  label: 太一餘糧
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d112
+    span:
+    - body
+    - 26858
+    - 26992
+  label: 空青
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d113
+    span:
+    - body
+    - 26992
+    - 27084
+  label: 紫石英
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d114
+    span:
+    - body
+    - 27084
+    - 27403
+  label: 白石英
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d115
+    span:
+    - body
+    - 27403
+    - 27749
+  label: 龍骨
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d116
+    span:
+    - body
+    - 27749
+    - 28077
+  label: 鹿茸
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d117
+    span:
+    - body
+    - 28077
+    - 28352
+  label: 鹿角膠
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d118
+    span:
+    - body
+    - 28352
+    - 28422
+  label: 鹿角
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d119
+    span:
+    - body
+    - 28422
+    - 29028
+  label: 牛黃
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d120
+    span:
+    - body
+    - 29028
+    - 29960
+  label: 阿膠
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d121
+    span:
+    - body
+    - 29960
+    - 30256
+  label: 麝香
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d122
+    span:
+    - body
+    - 30256
+    - 30740
+  label: 龜甲
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d123
+    span:
+    - body
+    - 30740
+    - 31065
+  label: 牡蠣
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d124
+    span:
+    - body
+    - 31065
+    - 31369
+  label: 桑螵蛸
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d125
+    span:
+    - body
+    - 31369
+    - 31797
+  label: 蜂蜜
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ec050_jc_001-d3d126
+    span:
+    - body
+    - 31797
+    - 32070
+  label: 蜜蠟
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4.h1s1
+    span:
+    - body
+    - 0
+    - 27009
+  label: 卷中本經中品
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d2
+    span:
+    - body
+    - 6
+    - 242
+  label: 玄參
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d3
+    span:
+    - body
+    - 242
+    - 467
+  label: 丹參
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d4
+    span:
+    - body
+    - 467
+    - 655
+  label: 紫參
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d5
+    span:
+    - body
+    - 655
+    - 951
+  label: 白前根附
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d6
+    span:
+    - body
+    - 951
+    - 1281
+  label: 當歸
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d7
+    span:
+    - body
+    - 1281
+    - 1882
+  label: 芍藥
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d8
+    span:
+    - body
+    - 1882
+    - 2301
+  label: 芎藭
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d9
+    span:
+    - body
+    - 2301
+    - 2642
+  label: 牡丹
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d10
+    span:
+    - body
+    - 2642
+    - 2994
+  label: 地榆
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d11
+    span:
+    - body
+    - 2994
+    - 3221
+  label: 紫草
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d12
+    span:
+    - body
+    - 3221
+    - 3455
+  label: 澤蘭
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d13
+    span:
+    - body
+    - 3455
+    - 3912
+  label: 茜草根
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d14
+    span:
+    - body
+    - 3912
+    - 4123
+  label: 秦艽
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d15
+    span:
+    - body
+    - 4123
+    - 4921
+  label: 防己
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d16
+    span:
+    - body
+    - 4921
+    - 5213
+  label: 木通
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d17
+    span:
+    - body
+    - 5213
+    - 5642
+  label: 葛根
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d18
+    span:
+    - body
+    - 5642
+    - 5658
+  label: 葛谷
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d19
+    span:
+    - body
+    - 5658
+    - 5682
+  label: 葛花附
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d20
+    span:
+    - body
+    - 5682
+    - 5697
+  label: 葛葉附
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d21
+    span:
+    - body
+    - 5697
+    - 5716
+  label: 葛蔓附
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d22
+    span:
+    - body
+    - 5716
+    - 6035
+  label: 麻黃
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d23
+    span:
+    - body
+    - 6035
+    - 6272
+  label: 白芷
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d24
+    span:
+    - body
+    - 6272
+    - 6525
+  label: 荊芥
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d25
+    span:
+    - body
+    - 6525
+    - 6787
+  label: 貝母
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d26
+    span:
+    - body
+    - 6787
+    - 7050
+  label: 蒼耳子
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d27
+    span:
+    - body
+    - 7050
+    - 7422
+  label: 款冬花
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d28
+    span:
+    - body
+    - 7422
+    - 7635
+  label: 紫菀
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d29
+    span:
+    - body
+    - 7635
+    - 7862
+  label: 知母
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d30
+    span:
+    - body
+    - 7862
+    - 8158
+  label: 瓜蔞根
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d31
+    span:
+    - body
+    - 8158
+    - 8471
+  label: 瞿麥
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d32
+    span:
+    - body
+    - 8471
+    - 8683
+  label: 苦參
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d33
+    span:
+    - body
+    - 8683
+    - 8909
+  label: 青蒿
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d34
+    span:
+    - body
+    - 8909
+    - 9149
+  label: 石葦
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d35
+    span:
+    - body
+    - 9149
+    - 9324
+  label: 海藻
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d36
+    span:
+    - body
+    - 9324
+    - 9703
+  label: 水萍
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d37
+    span:
+    - body
+    - 9703
+    - 9876
+  label: 萆薢
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d38
+    span:
+    - body
+    - 9876
+    - 10154
+  label: 白茅根
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d39
+    span:
+    - body
+    - 10154
+    - 10382
+  label: 狗脊
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d40
+    span:
+    - body
+    - 10382
+    - 10696
+  label: 淫羊藿
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d41
+    span:
+    - body
+    - 10696
+    - 10872
+  label: 紫葳
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d42
+    span:
+    - body
+    - 10872
+    - 11095
+  label: 薤白
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d43
+    span:
+    - body
+    - 11095
+    - 11315
+  label: 龍膽
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d44
+    span:
+    - body
+    - 11315
+    - 11569
+  label: 黃芩
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d45
+    span:
+    - body
+    - 11569
+    - 11725
+  label: 藁本
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d46
+    span:
+    - body
+    - 11725
+    - 12022
+  label: 百合
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d47
+    span:
+    - body
+    - 12022
+    - 12529
+  label: 乾薑
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d48
+    span:
+    - body
+    - 12529
+    - 12766
+  label: 赤小豆
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d49
+    span:
+    - body
+    - 12766
+    - 12854
+  label: 大豆黃卷
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d50
+    span:
+    - body
+    - 12854
+    - 13229
+  label: 白薇
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d51
+    span:
+    - body
+    - 13229
+    - 13333
+  label: 敗醬
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d52
+    span:
+    - body
+    - 13333
+    - 13518
+  label: 白蘚根皮
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d53
+    span:
+    - body
+    - 13518
+    - 13621
+  label: 蓼實
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d54
+    span:
+    - body
+    - 13621
+    - 13856
+  label: 薇銜
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d55
+    span:
+    - body
+    - 13856
+    - 14131
+  label: 土瓜根
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d56
+    span:
+    - body
+    - 14131
+    - 14503
+  label: 厚朴
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d57
+    span:
+    - body
+    - 14503
+    - 14880
+  label: 黃柏
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d58
+    span:
+    - body
+    - 14880
+    - 15314
+  label: 梔子
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d59
+    span:
+    - body
+    - 15314
+    - 15570
+  label: 杏仁
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d60
+    span:
+    - body
+    - 15570
+    - 15856
+  label: 桃仁
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d61
+    span:
+    - body
+    - 15856
+    - 15902
+  label: 桃膠附
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d62
+    span:
+    - body
+    - 15902
+    - 16221
+  label: 烏梅
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d63
+    span:
+    - body
+    - 16221
+    - 16562
+  label: 枳實
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d64
+    span:
+    - body
+    - 16562
+    - 16774
+  label: 枳殼附
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d65
+    span:
+    - body
+    - 16774
+    - 17061
+  label: 山茱萸
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d66
+    span:
+    - body
+    - 17061
+    - 17307
+  label: 吳茱萸
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d67
+    span:
+    - body
+    - 17307
+    - 17791
+  label: 豬苓
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d68
+    span:
+    - body
+    - 17791
+    - 18019
+  label: 蕪荑
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d69
+    span:
+    - body
+    - 18019
+    - 18414
+  label: 皂莢
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d70
+    span:
+    - body
+    - 18414
+    - 18518
+  label: 皂角刺附
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d71
+    span:
+    - body
+    - 18518
+    - 18642
+  label: 皂莢子附
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d72
+    span:
+    - body
+    - 18642
+    - 18794
+  label: 肥皂莢附
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d73
+    span:
+    - body
+    - 18794
+    - 19000
+  label: 秦皮
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d74
+    span:
+    - body
+    - 19000
+    - 19293
+  label: 䈽竹葉
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d75
+    span:
+    - body
+    - 19293
+    - 19386
+  label: 竹瀝附
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d76
+    span:
+    - body
+    - 19386
+    - 19551
+  label: 竹茹附
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d77
+    span:
+    - body
+    - 19551
+    - 20057
+  label: 石膏
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d78
+    span:
+    - body
+    - 20057
+    - 20390
+  label: 慈石
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d79
+    span:
+    - body
+    - 20390
+    - 20611
+  label: 石硫黃
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d80
+    span:
+    - body
+    - 20611
+    - 21014
+  label: 陽起石
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d81
+    span:
+    - body
+    - 21014
+    - 21418
+  label: 雄黃
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d82
+    span:
+    - body
+    - 21418
+    - 21619
+  label: 雌黃
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d83
+    span:
+    - body
+    - 21619
+    - 22146
+  label: 水銀
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d84
+    span:
+    - body
+    - 22146
+    - 22343
+  label: 鐵落
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d85
+    span:
+    - body
+    - 22343
+    - 22780
+  label: 犀角
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d86
+    span:
+    - body
+    - 22780
+    - 23133
+  label: 羚羊角
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d87
+    span:
+    - body
+    - 23133
+    - 23402
+  label: 羚羊角
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d88
+    span:
+    - body
+    - 23402
+    - 23573
+  label: 蝟皮
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d89
+    span:
+    - body
+    - 23573
+    - 23936
+  label: 鱉甲
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d90
+    span:
+    - body
+    - 23936
+    - 24063
+  label: 蟹
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d91
+    span:
+    - body
+    - 24063
+    - 24138
+  label: 蟹殼附
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d92
+    span:
+    - body
+    - 24138
+    - 24611
+  label: 蚱蟬
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d93
+    span:
+    - body
+    - 24611
+    - 24719
+  label: 蟬蛻附
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d94
+    span:
+    - body
+    - 24719
+    - 25125
+  label: 白殭蠶
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d95
+    span:
+    - body
+    - 25125
+    - 25344
+  label: 原蠶砂附
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d96
+    span:
+    - body
+    - 25344
+    - 25520
+  label: 樗雞
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d97
+    span:
+    - body
+    - 25520
+    - 25825
+  label: 䗪蟲
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d98
+    span:
+    - body
+    - 25825
+    - 25954
+  label: 蛞蝓
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d99
+    span:
+    - body
+    - 25954
+    - 26064
+  label: 蝸牛附
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d100
+    span:
+    - body
+    - 26064
+    - 26194
+  label: 露蜂房
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d101
+    span:
+    - body
+    - 26194
+    - 26426
+  label: 烏賊魚骨
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d102
+    span:
+    - body
+    - 26426
+    - 26659
+  label: 文蛤
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ec050_jc_002-d4d103
+    span:
+    - body
+    - 26659
+    - 27009
+  label: 發髲
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5.h1s1
+    span:
+    - body
+    - 0
+    - 17692
+  label: 卷下本經下品
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d2
+    span:
+    - body
+    - 6
+    - 1190
+  label: 附子
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d3
+    span:
+    - body
+    - 1190
+    - 1502
+  label: 天雄
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d4
+    span:
+    - body
+    - 1502
+    - 1615
+  label: 烏頭附
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d5
+    span:
+    - body
+    - 1615
+    - 2173
+  label: 烏喙附
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d6
+    span:
+    - body
+    - 2173
+    - 2897
+  label: 大黃
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d7
+    span:
+    - body
+    - 2897
+    - 3125
+  label: 半夏
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d8
+    span:
+    - body
+    - 3125
+    - 3767
+  label: 連翹
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d9
+    span:
+    - body
+    - 3767
+    - 3868
+  label: 翹根
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d10
+    span:
+    - body
+    - 3868
+    - 4280
+  label: 桔梗
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d11
+    span:
+    - body
+    - 4280
+    - 4560
+  label: 白頭翁根
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d12
+    span:
+    - body
+    - 4560
+    - 4793
+  label: 甘遂
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d13
+    span:
+    - body
+    - 4793
+    - 5155
+  label: 天南星
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d14
+    span:
+    - body
+    - 5155
+    - 5464
+  label: 大戟
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d15
+    span:
+    - body
+    - 5464
+    - 5915
+  label: 澤漆
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d16
+    span:
+    - body
+    - 5915
+    - 6340
+  label: 常山
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d17
+    span:
+    - body
+    - 6340
+    - 6663
+  label: 蜀漆
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d18
+    span:
+    - body
+    - 6663
+    - 7101
+  label: 葶藶子
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d19
+    span:
+    - body
+    - 7101
+    - 7469
+  label: 蕘花
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d20
+    span:
+    - body
+    - 7469
+    - 7712
+  label: 芫花
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d21
+    span:
+    - body
+    - 7712
+    - 7922
+  label: 萹蓄
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d22
+    span:
+    - body
+    - 7922
+    - 8135
+  label: 商陸根
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d23
+    span:
+    - body
+    - 8135
+    - 8307
+  label: 藜蘆
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d24
+    span:
+    - body
+    - 8307
+    - 8617
+  label: 旋覆花
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d25
+    span:
+    - body
+    - 8617
+    - 8809
+  label: 青葙
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d26
+    span:
+    - body
+    - 8809
+    - 8942
+  label: 貫眾根
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d27
+    span:
+    - body
+    - 8942
+    - 9186
+  label: 蛇含草
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d28
+    span:
+    - body
+    - 9186
+    - 9453
+  label: 狼毒根
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d29
+    span:
+    - body
+    - 9453
+    - 9653
+  label: 狼牙根
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d30
+    span:
+    - body
+    - 9653
+    - 9865
+  label: 羊蹄根
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d31
+    span:
+    - body
+    - 9865
+    - 10166
+  label: 羊躑躅花
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d32
+    span:
+    - body
+    - 10166
+    - 10670
+  label: 瓜蒂
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d33
+    span:
+    - body
+    - 10670
+    - 11000
+  label: 莨菪子
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d34
+    span:
+    - body
+    - 11000
+    - 11225
+  label: 夏枯草
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d35
+    span:
+    - body
+    - 11225
+    - 11615
+  label: 蚤休
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d36
+    span:
+    - body
+    - 11615
+    - 11772
+  label: 白芨根
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d37
+    span:
+    - body
+    - 11772
+    - 11997
+  label: 白蘞根
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d38
+    span:
+    - body
+    - 11997
+    - 12300
+  label: 鬼臼
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d39
+    span:
+    - body
+    - 12300
+    - 12449
+  label: 梓白皮
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d40
+    span:
+    - body
+    - 12449
+    - 12723
+  label: 柳花
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d41
+    span:
+    - body
+    - 12723
+    - 12767
+  label: 柳葉附
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d42
+    span:
+    - body
+    - 12767
+    - 12933
+  label: 楊柳枝及根白皮附
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d43
+    span:
+    - body
+    - 12933
+    - 13059
+  label: 郁李仁
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d44
+    span:
+    - body
+    - 13059
+    - 13496
+  label: 巴豆
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d45
+    span:
+    - body
+    - 13496
+    - 13770
+  label: 雷丸
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d46
+    span:
+    - body
+    - 13770
+    - 14045
+  label: 代赭石
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d47
+    span:
+    - body
+    - 14045
+    - 14268
+  label: 鉛丹
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d48
+    span:
+    - body
+    - 14268
+    - 14457
+  label: 鉛粉
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d49
+    span:
+    - body
+    - 14457
+    - 14647
+  label: 戎鹽
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d50
+    span:
+    - body
+    - 14647
+    - 14930
+  label: 石灰
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d51
+    span:
+    - body
+    - 14930
+    - 15245
+  label: 天鼠屎
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d52
+    span:
+    - body
+    - 15245
+    - 15521
+  label: 蝦蟆
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d53
+    span:
+    - body
+    - 15521
+    - 15694
+  label: 蜈蚣
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d54
+    span:
+    - body
+    - 15694
+    - 15917
+  label: 蚯蚓
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d55
+    span:
+    - body
+    - 15917
+    - 16153
+  label: 蛇蛻
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d56
+    span:
+    - body
+    - 16153
+    - 16346
+  label: 斑蝥
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d57
+    span:
+    - body
+    - 16346
+    - 16572
+  label: 蜣螂
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d58
+    span:
+    - body
+    - 16572
+    - 16812
+  label: 鼠婦
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d59
+    span:
+    - body
+    - 16812
+    - 16968
+  label: 水蛭
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d60
+    span:
+    - body
+    - 16968
+    - 17276
+  label: 雀甕
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d61
+    span:
+    - body
+    - 17276
+    - 17483
+  label: 螢火
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ec050_jc_003-d5d62
+    span:
+    - body
+    - 17483
+    - 17692
+  label: 衣魚
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ec050_jc_000-d6.h1s1
+    span:
+    - body
+    - 0
+    - 508
+  label: 跋
+  type: section
+  level: 1
+hash: sha256:385491d2411110fddc7ab7aa948c5665847ea28b29020dcffc326b2382508b89
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
